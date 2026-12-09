@@ -1,0 +1,8 @@
+{
+  "position": [{"id": "p-001", "name": "AI Agent工程师", "industry": "人工智能", "level": "中级", "updateTime": "2026-08-01"}, {"id": "p-002", "name": "AIGC产品经理", "industry": "互联网", "level": "中级", "updateTime": "2026-07-29"}],
+  "skill": [{"id": "s-001", "name": "Agent编排", "category": "人工智能", "heat": 98, "updateTime": "2026-08-01"}, {"id": "s-002", "name": "数据治理", "category": "数据", "heat": 82, "updateTime": "2026-07-28"}],
+  "company": [{"id": "c-001", "name": "智引科技", "industry": "人工智能", "scale": "500-999人", "location": "上海"}, {"id": "c-002", "name": "未来内容", "industry": "互联网", "scale": "100-499人", "location": "北京"}],
+  "user": [{"id": "u-001", "username": "张晨", "phone": "13800000001", "email": "zhangchen@example.com", "company": "智引科技", "role": "HR", "status": "正常"}, {"id": "u-002", "username": "李然", "phone": "13800000002", "email": "liran@example.com", "company": "未来内容", "role": "用户", "status": "正常"}],
+  "collectionSources": [{"id": "zl", "name": "智联招聘", "desc": "可采集：岗位、技能、公司", "bg": "#3b82f6"}, {"id": "lp", "name": "猎聘", "desc": "可采集：岗位、技能、公司", "bg": "#f97316"}, {"id": "gw", "name": "企业官网", "desc": "可采集：公司、新闻、薪资", "bg": "#14b8a6"}],
+  "collectionRecords": [{"id": "r-001", "time": "2026-08-01 10:30:15", "source": "智联招聘", "type": "岗位数据", "status": "success", "statusLabel": "采集完成"}, {"id": "r-002", "time": "2026-08-01 09:30:45", "source": "企业官网", "type": "公司数据", "status": "loading", "statusLabel": "采集中"}, {"id": "r-003", "time": "2026-08-01 09:00:20", "source": "猎聘", "type": "技能数据", "status": "pending", "statusLabel": "等待执行"}]
+}

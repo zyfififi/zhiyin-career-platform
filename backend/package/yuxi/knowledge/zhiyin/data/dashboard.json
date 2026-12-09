@@ -1,0 +1,19 @@
+{
+  "stats": {"positionCount": 1286, "skillCount": 4620, "companyCount": 318, "newPositionToday": 86},
+  "topNewPositions": [
+    {"rank": 1, "id": "ai-agent-engineer", "name": "AI Agent工程师", "industry": "人工智能", "discoverTime": "2026-08-01", "heat": 98},
+    {"rank": 2, "id": "aigc-product-manager", "name": "AIGC产品经理", "industry": "互联网", "discoverTime": "2026-07-29", "heat": 92},
+    {"rank": 3, "id": "data-governance-engineer", "name": "数据治理工程师", "industry": "企业服务", "discoverTime": "2026-07-25", "heat": 86}
+  ],
+  "industryCloudData": [{"name": "人工智能", "value": 98}, {"name": "金融", "value": 82}, {"name": "电商", "value": 76}, {"name": "医疗", "value": 64}, {"name": "教育", "value": 56}],
+  "positionAreaDataMap": {
+    "pos-1": {"series": [{"name": "需求", "data": [32, 48, 67, 89]}, {"name": "技能", "data": [15, 26, 44, 61]}], "milestones": [{"time": "2024", "event": "大模型应用进入岗位要求"}, {"time": "2025", "event": "Agent 编排能力成为核心技能"}]},
+    "pos-2": {"series": [{"name": "需求", "data": [25, 39, 56, 73]}, {"name": "技能", "data": [14, 21, 35, 49]}], "milestones": [{"time": "2024", "event": "生成式 AI 产品加速落地"}, {"time": "2025", "event": "评估与治理要求增加"}]}
+  },
+  "skillChangeTop": [{"rank": 1, "name": "AI产品经理", "change": "+46%", "skills": "Agent设计、模型评估"}, {"rank": 2, "name": "数据治理工程师", "change": "+38%", "skills": "数据质量、隐私合规"}],
+  "positionTrendData": {"years": ["2023", "2024", "2025", "2026"], "series": [{"name": "AI产品经理", "data": [34, 56, 87, 126]}, {"name": "数据治理工程师", "data": [29, 42, 61, 79]}]},
+  "hotSkillsData": {"AI产品经理": [{"name": "产品设计", "value": 88}, {"name": "提示词工程", "value": 76}, {"name": "模型评估", "value": 68}], "数据治理工程师": [{"name": "数据质量", "value": 89}, {"name": "SQL", "value": 81}, {"name": "数据合规", "value": 72}]},
+  "dataSourceStats": {"sourceCount": 6, "taskCount": 12, "updateFrequency": "每日"},
+  "dataSourceCategoryList": [{"name": "岗位", "value": 42, "color": "#F56C2D"}, {"name": "技能", "value": 31, "color": "#409EFF"}, {"name": "公司", "value": 18, "color": "#67C23A"}, {"name": "用户", "value": 9, "color": "#9B59B6"}],
+  "learningResourceData": [{"name": "视频", "value": 86}, {"name": "课程", "value": 54}, {"name": "资料", "value": 120}, {"name": "案例", "value": 38}, {"name": "试题", "value": 72}]
+}

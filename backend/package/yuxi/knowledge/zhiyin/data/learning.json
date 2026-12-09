@@ -1,0 +1,8 @@
+{
+  "recommendations": [
+    {"id": "learn-001", "title": "企业智能体开发实战", "category": "课程", "level": "进阶", "provider": "智引学院", "duration": "12小时", "skills": ["Agent编排", "RAG"]},
+    {"id": "learn-002", "title": "生成式 AI 产品设计", "category": "视频", "level": "入门", "provider": "产品实验室", "duration": "6小时", "skills": ["AIGC", "产品设计"]},
+    {"id": "learn-003", "title": "数据治理与合规指南", "category": "资料", "level": "中级", "provider": "数据研究院", "duration": "4小时", "skills": ["数据质量", "数据合规"]}
+  ],
+  "resources": [{"name": "视频", "value": 86}, {"name": "课程", "value": 54}, {"name": "资料", "value": 120}, {"name": "案例", "value": 38}, {"name": "试题", "value": 72}]
+}

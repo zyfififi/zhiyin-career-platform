@@ -1,0 +1,7 @@
+{
+  "jobs": [
+    {"id": "job-001", "title": "AI Agent工程师", "company": "智引科技", "area": "上海", "salary": "25-35K", "salaryMin": 25, "salaryMax": 35, "degree": "本科", "experience": "3-5年", "skills": ["Python", "LLM应用开发", "Agent编排"], "description": "负责企业智能体平台研发与交付。"},
+    {"id": "job-002", "title": "AIGC产品经理", "company": "未来内容", "area": "北京", "salary": "20-30K", "salaryMin": 20, "salaryMax": 30, "degree": "本科", "experience": "3-5年", "skills": ["产品设计", "AIGC", "数据分析"], "description": "负责生成式 AI 产品规划和迭代。"},
+    {"id": "job-003", "title": "数据治理工程师", "company": "数智服务", "area": "深圳", "salary": "18-28K", "salaryMin": 18, "salaryMax": 28, "degree": "本科", "experience": "2-4年", "skills": ["SQL", "数据质量", "数据合规"], "description": "负责企业数据标准、质量与治理平台。"}
+  ]
+}

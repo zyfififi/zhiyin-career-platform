@@ -1,0 +1,159 @@
+/* ===== 职引模块 — 样式 ===== */
+/* 安全规则：只用类选择器，不碰 * / html / body / #app 等全局选择器 */
+
+:root {
+  --primary-orange: #F56C2D;
+  --primary-orange-light: #FFF0E8;
+  --primary-orange-dark: #E05A1E;
+  --success-green: #67C23A;
+  --warning-yellow: #E6A23C;
+  --danger-red: #F56C6C;
+  --text-primary: #303133;
+  --text-regular: #606266;
+  --text-secondary: #909399;
+  --text-placeholder: #C0C4CC;
+  --border-color: #EBEEF5;
+  --bg-page: #F5F7FA;
+  --bg-card: #FFFFFF;
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* ===== Element Plus 橙色主题覆写 ===== */
+.el-button--primary {
+  --el-button-bg-color: var(--primary-orange);
+  --el-button-border-color: var(--primary-orange);
+  --el-button-hover-bg-color: var(--primary-orange-dark);
+  --el-button-hover-border-color: var(--primary-orange-dark);
+  --el-button-active-bg-color: var(--primary-orange-dark);
+}
+
+.el-button--success {
+  --el-button-bg-color: var(--success-green);
+  --el-button-border-color: var(--success-green);
+}
+
+/* ===== 表格 ===== */
+.el-table {
+  --el-table-border: none;
+}
+.el-table th.el-table__cell {
+  background-color: #fafafa;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+/* ===== 分页 ===== */
+.el-pagination {
+  justify-content: center;
+  margin-top: 16px;
+}
+
+/* ===== 标签 ===== */
+.el-tag--warning {
+  --el-tag-bg-color: var(--primary-orange-light);
+  --el-tag-border-color: var(--primary-orange);
+  --el-tag-text-color: var(--primary-orange);
+}
+
+/* ===== 弹窗 ===== */
+.el-dialog__header {
+  border-bottom: 1px solid var(--border-color);
+  padding: 16px 20px;
+}
+.el-dialog__body {
+  padding: 20px;
+}
+.el-dialog__footer {
+  border-top: 1px solid var(--border-color);
+  padding: 12px 20px;
+}
+
+/* ===== 职引卡片 ===== */
+.card {
+  background: var(--bg-card);
+  border-radius: 12px;
+  box-shadow: var(--shadow-card);
+  padding: 20px;
+  margin-bottom: 16px;
+  border: none;
+}
+
+/* ===== 页面标题 ===== */
+.page-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+.page-subtitle {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+/* ===== 统计数字 ===== */
+.stat-number {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+.stat-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+
+/* ===== 星级评分 ===== */
+.star-rating {
+  color: #FFB800;
+  font-size: 14px;
+}
+
+/* ===== 职引布局（仅用于无sidebar嵌入场景） ===== */
+.layout-container {
+  display: flex;
+  min-height: 100vh;
+}
+.main-content {
+  flex: 1;
+  margin-left: 220px;
+  display: flex;
+  flex-direction: column;
+  transition: margin-left 0.3s;
+}
+.main-content.collapsed {
+  margin-left: 64px;
+}
+.main-content-area {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+/* ===== app-header / app-footer ===== */
+.app-header {
+  height: 60px;
+  background: #fff;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 0 24px;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.app-footer {
+  height: 48px;
+  background: #fff;
+  border-top: 1px solid var(--border-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  gap: 24px;
+}
