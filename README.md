@@ -4,13 +4,17 @@
 
 > 本仓库是团队项目的代码快照。平台基于开源项目 [Yuxi（语析）](https://github.com/xerrors/Yuxi) 二次开发，遵循 MIT 许可。
 
+**原站与存档：** `zhiyin.asia` 的原在线服务已停止。可在 [作品集原版界面存档](https://zhaiyifei.xin/projects/zhiyin/) 浏览由本项目 Vue 组件构建的只读版本。登录、简历上传、人岗匹配计算与数字人面试等服务不在线。源码仓库保留完整实现，不包含原生产环境或其数据卷。
+
 ## 它解决什么问题
 
 传统职业规划工具的两个硬伤：**岗位信息是静态的**（写死的岗位库，跟不上市场变化），**建议是不可执行的**（只告诉你"要提升沟通能力"，不告诉你缺哪几个技能点、去哪学）。
 
 这个平台的做法是把招聘数据变成可计算的能力图谱：先从业界真实的 2.5 万条岗位数据里聚类出岗位族群、抽取技能词条，建立岗位—技能关联；再把用户简历解析成同样的技能向量，用图谱做匹配与差距分析，最后落到具体学习资源和模拟面试。
 
-## 数据规模
+## 原项目历史数据规模
+
+以下为原项目的历史规模；不等于公开源码仓库的种子或作品集可浏览的数据规模。
 
 | 指标 | 数量 |
 | :--- | ---: |
@@ -39,7 +43,7 @@
 
 | 层 | 技术 |
 | :--- | :--- |
-| 前端 | Vue 3 · Vite · Pinia · Element Plus · ECharts / ECharts-GL（3D 图谱） |
+| 前端 | Vue 3 · Vite · Pinia · Element Plus · ECharts · AntV G6（2D 图谱）· Three.js（3D 图谱） |
 | 后端 | FastAPI · LangGraph（多智能体编排）· ARQ（异步 worker） |
 | 存储 | PostgreSQL · MySQL · Redis · MinIO · Milvus（向量检索）· Neo4j（图谱） |
 | 文档解析 | MinerU · PaddleX · RapidOCR |
@@ -56,6 +60,7 @@
 ├── docker/             # 各服务 Dockerfile 与解析器配置（不包含运行时数据卷）
 ├── docs/               # 项目文档：架构、部署、Agent、vibe 需求交接记录
 ├── data/               # 岗位数据清洗与入库脚本（SQL / Python）
+│   └── snapshots/      # 原项目留存的只读公开岗位快照（非全量数据）
 ├── packages/           # yuxi-cli 等工具包
 ├── scripts/            # 初始化与运维脚本
 ├── docker-compose.yml
@@ -75,7 +80,7 @@ docker compose up -d --build
 # 前端 http://localhost:5173   后端 API http://localhost:5050
 ```
 
-数据初始化脚本见 `data/`，执行顺序与校验方式写在 `docs/zhiyin/` 下的操作手册里。
+数据初始化脚本见 `data/`，执行顺序与校验方式写在 `docs/zhiyin/` 下的操作手册里。`data/snapshots/positions.json` 来自原工程 `all_pos.json`，保留岗位列表第 1 页的 20 条记录及职责、定义、技能和演化字段；文件的 `total` 是当时的接口总数，不代表此文件包含全部记录。该快照用于只读展示，不是生产数据库恢复包。
 
 ## 团队协作
 
